@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Türchen</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#30356e">
+<meta name="apple-mobile-web-app-title" content="Türchen">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:Caprasimo;src:url(schrift/caprasimo.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:Figtree;font-weight:400;src:url(schrift/figtree-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:Figtree;font-weight:400;src:url(schrift/figtree-ext-400.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-02AF}
+@font-face{font-family:Figtree;font-weight:600;src:url(schrift/figtree-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px 20px;background:linear-gradient(#30356e,#86508c 48%,#e57b8b 84%,#ffc692) fixed;color:#3a2420;font:17px/1.4 Figtree,"Segoe UI",sans-serif;overflow-x:hidden}
+main{position:relative;width:min(400px,100%);text-align:center}
+.bild{position:relative;width:min(300px,82%);margin:0 auto -20px}.bild svg{display:block;width:100%;height:auto;overflow:visible}.bild .tuer{position:relative}.tuer>svg+svg{position:absolute;inset:0}
+.loewe{position:absolute;right:-15%;bottom:-4px;width:39%}
+form{position:relative;padding:34px 22px 26px;border-radius:24px;background:#fffaf0;box-shadow:0 10px 34px #0003}
+h1{margin:0;font:400 28px/1.15 Caprasimo,Georgia,serif}p{margin:0}.tr{color:#17707a;margin-top:4px}
+input{width:100%;height:56px;margin-top:18px;padding:0 18px;border:3px solid #c7364a;border-radius:18px;background:#fff;font:600 22px Figtree,sans-serif;text-align:center;color:inherit}
+button{width:100%;min-height:58px;margin-top:12px;border:0;border-radius:29px;background:#c7364a;color:#fff;font:600 17px/1.25 Figtree,sans-serif;box-shadow:0 4px 0 #8f2036;cursor:pointer}button small{display:block;font-size:14px;font-weight:400}button:active{transform:translateY(3px);box-shadow:0 1px 0 #8f2036}button:disabled{opacity:.7}
+:focus-visible{outline:3px solid #17707a;outline-offset:3px}
+#antwort{min-height:2.8em;margin-top:14px;font-weight:600}
+.stern{position:fixed;width:16px;height:16px;fill:#ffd76a;animation:blink 3s ease-in-out infinite}@keyframes blink{0%,100%{opacity:.25;scale:.6}50%{opacity:1;scale:1.1}}
+.wach .zu,.wach .maul{opacity:0}
+@keyframes kopf{0%,100%{transform:none}14%,46%,78%{transform:translateX(-5px) rotate(-2deg)}30%,62%{transform:translateX(5px) rotate(2deg)}}
+@keyframes gesicht{0%,100%{transform:none}14%,46%,78%{transform:translateX(-21px) scaleX(.86)}30%,62%{transform:translateX(21px) scaleX(.86)}}
+.nein .kopf{animation:kopf 1.35s ease-in-out;transform-origin:120px 150px}.nein .gesicht{animation:gesicht 1.35s ease-in-out;transform-origin:120px 90px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="fell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c67c"/><stop offset="1" stop-color="#e09a4a"/></linearGradient>
+  <radialGradient id="wange"><stop offset="0" stop-color="#ee8068" stop-opacity=".62"/><stop offset="1" stop-color="#ee8068" stop-opacity="0"/></radialGradient>
+  <clipPath id="kopfrund"><ellipse cx="120" cy="84" rx="65" ry="55"/></clipPath>
+  <radialGradient id="innen" cx=".5" cy=".6" r=".7"><stop offset="0" stop-color="#fff6d2"/><stop offset="1" stop-color="#ffc861"/></radialGradient>
+</defs></svg>
+<main>
+  <div class="bild" aria-hidden="true"><div class="tuer"><svg viewBox="0 0 300 208" aria-hidden="true"><path d="M15 182V98Q15 14 150 14T285 98V182Z" fill="#fff" stroke="#e6cfae" stroke-width="17" stroke-linejoin="round"/><path d="M15 182V98Q15 14 150 14T285 98V182Z" fill="none" stroke="#fffaf0" stroke-width="12" stroke-linejoin="round"/><path d="M15 182V98Q15 14 150 14T285 98V182Z" fill="url(#innen)"/><path d="M2 182H298v9q0 5-5 5H7q-5 0-5-5Z" fill="#e6cfae"/><path d="M2 182H298v5H2Z" fill="#fffaf0"/><svg x="105" y="74" width="90" height="90" viewBox="0 0 64 64" class="gabe"><circle cx="32" cy="17" r="10" fill="#33211c"/><path d="M27 24h10v8q17 3 19 26H8q2-23 19-26Z" fill="#a63d28"/><path d="M14 30q-5 4-6 10M50 30q5 4 6 10M20 22q-6 2-9 7M44 22q6 2 9 7" stroke="#fff8e8" stroke-width="3" fill="none" stroke-linecap="round"/></svg><g transform="translate(9 182)"><path d="M-9 0L-7-14H7L9 0Z" fill="#c9643f"/><g transform="translate(0 -44) scale(0.8)"><path d="M0 0V36" stroke="#3f8f5b" stroke-width="3.4"/><path d="M0 34Q-16 24-14 6-3 14 0 30 3 13 14 9 14 26 0 34Z" fill="#3f8f5b"/><path d="M-12-17Q-13 5 0 6 13 5 12-17L5-8 0-20-5-8Z" fill="#e2385a"/><path d="M0-20Q6-6 0 6-6-6 0-20Z" fill="#fff" opacity=".28"/></g></g><g transform="translate(291 182)"><path d="M-7 0h14v-3h-2v-18h-10V-3h-2Z" fill="#5a3a30"/><rect x="-4" y="-19" width="8" height="14" fill="#ffd76a"/><path d="M-6-21L0-28 6-21Z" fill="#5a3a30"/></g></svg><svg viewBox="0 0 300 208" aria-hidden="true"><clipPath id="k0mc0q"><path d="M15 182V98Q15 14 150 14T285 98V182Z"/></clipPath><path d="M15 182V98Q15 14 150 14T285 98V182Z" fill="#c7364a"/><g clip-path="url(#k0mc0q)"><path d="M0 0h26v210H0Z" fill="#fff" opacity=".16"/><g stroke="#ffd76a" stroke-width="3" stroke-linecap="round"><path d="M95 74L115 74"/><path d="M93.52627944162883 79.5L103.05255888325766 85"/><path d="M89.5 83.52627944162883L99.5 100.8467875173176"/><path d="M84 85L84 96"/><path d="M78.5 83.52627944162883L68.5 100.84678751731761"/><path d="M74.47372055837117 79.5L64.94744111674234 85"/><path d="M73 74L53 74"/><path d="M74.47372055837117 68.5L64.94744111674234 63.00000000000001"/><path d="M78.5 64.47372055837118L68.49999999999999 47.153212482682406"/><path d="M84 63L84 52"/><path d="M89.5 64.47372055837117L99.5 47.153212482682406"/><path d="M93.52627944162882 68.5L103.05255888325765 62.999999999999986"/><path d="M227 74L247 74"/><path d="M225.52627944162882 79.5L235.05255888325766 85"/><path d="M221.5 83.52627944162883L231.5 100.8467875173176"/><path d="M216 85L216 96"/><path d="M210.5 83.52627944162883L200.5 100.84678751731761"/><path d="M206.47372055837118 79.5L196.94744111674234 85"/><path d="M205 74L185 74"/><path d="M206.47372055837118 68.5L196.94744111674234 63.00000000000001"/><path d="M210.5 64.47372055837118L200.5 47.153212482682406"/><path d="M216 63L216 52"/><path d="M221.5 64.47372055837117L231.5 47.153212482682406"/><path d="M225.52627944162882 68.5L235.05255888325763 62.999999999999986"/></g><rect x="34" y="118" width="96" height="52" rx="6" fill="none" stroke="#ffd76a" stroke-width="3.5"/><rect x="170" y="118" width="96" height="52" rx="6" fill="none" stroke="#ffd76a" stroke-width="3.5"/><path class="" transform="translate(60 144) scale(1)" d="M0-10Q1.4-1.4 10 0 1.4 1.4 0 10-1.4 1.4-10 0-1.4-1.4 0-10Z" fill="#ffd76a"/><path class="" transform="translate(240 144) scale(1)" d="M0-10Q1.4-1.4 10 0 1.4 1.4 0 10-1.4 1.4-10 0-1.4-1.4 0-10Z" fill="#ffd76a"/><path class="" transform="translate(140 40) scale(0.6)" d="M0-10Q1.4-1.4 10 0 1.4 1.4 0 10-1.4 1.4-10 0-1.4-1.4 0-10Z" fill="#ffd76a"/><path class="" transform="translate(160 40) scale(0.6)" d="M0-10Q1.4-1.4 10 0 1.4 1.4 0 10-1.4 1.4-10 0-1.4-1.4 0-10Z" fill="#ffd76a"/><path d="M150 0V200" stroke="#8f2036" stroke-width="4"/><path d="M0 172h320v40H0Z" fill="#8f2036" opacity=".35"/></g><path d="M15 182V98Q15 14 150 14T285 98V182Z" fill="none" stroke="#8f2036" stroke-width="3.5"/><circle cx="138" cy="118" r="5.500" fill="#ffd76a"/><circle cx="162" cy="118" r="5.500" fill="#ffd76a"/></svg></div><div class="loewe wach" id="loewe"><svg viewBox="-6 -72 260 338" width="100%" aria-hidden="true"><path d="M178 226q44 4 40-40" fill="none" stroke="#dd9546" stroke-width="13" stroke-linecap="round"/><path d="M218 192q-18-14-4-36 18 14 14 34Z" fill="#8a4a2a"/><path d="M120 112C66 112 48 186 54 234q2 18 24 18h84q22 0 24-18c6-48-12-122-66-122Z" fill="url(#fell)"/><path d="M120 134c-28 0-34 58-32 110h64c2-52-4-110-32-110Z" fill="#fbdfb0"/><g fill="#eab064"><path d="M84 176h28v66H84zM128 176h28v66h-28z"/></g><g fill="#f4c077"><ellipse cx="97" cy="246" rx="21" ry="12"/><ellipse cx="143" cy="246" rx="21" ry="12"/></g><g stroke="#b96a31" stroke-width="3" stroke-linecap="round"><path d="M91 246v7M100 246v7M139 246v7M148 246v7"/></g><g class="kopf"><g class="hinten"><path d="M50 40q-14-30 14-28 6-18 24-8 14-16 32-6 18-10 32 6 18-10 24 8 28-2 14 28 14 14 4 34 8 22-12 34-4 22-28 18H86q-24 4-28-18-20-12-12-34-10-20 4-34Z" fill="#b96a31"/><g transform="translate(66 42) scale(1 1)"><circle r="21" fill="#e2a052"/><circle cy="2" r="12" fill="#f8d3ae"/></g><g transform="translate(174 42) scale(1 1)"><circle r="21" fill="#e2a052"/><circle cy="2" r="12" fill="#f8d3ae"/></g></g><ellipse cx="120" cy="84" rx="66" ry="56" fill="url(#fell)"/><path d="M110 32q4-18 12-22 4 12 14 20Z" fill="#b96a31"/><g clip-path="url(#kopfrund)"><g class="gesicht"><ellipse cx="72" cy="105" rx="19" ry="13" fill="url(#wange)"/><ellipse cx="168" cy="105" rx="19" ry="13" fill="url(#wange)"/></g></g><g class="gesicht"><g fill="#cf8a3c"><ellipse cx="104" cy="48" rx="4" ry="6"/><ellipse cx="120" cy="44" rx="4" ry="7"/><ellipse cx="136" cy="48" rx="4" ry="6"/></g><g><g class="maul"><path d="M94 108Q120 98 146 108 150 150 120 152 90 150 94 108Z" fill="#7a2231"/><path d="M102 138q18-14 36 0-6 13-18 13t-18-13Z" fill="#ef8583"/><path d="M103 108l5 11 6-11ZM126 108l6 11 5-11Z" fill="#fff"/></g><path d="M120 90c22 0 36 8 34 20-2 10-22 12-34 4-12 8-32 6-34-4-2-12 12-20 34-20Z" fill="#fdeacb"/><path class="strich" d="M120 100v14m0 0q-8 10-18 5m18-5q8 10 18 5" stroke="#5a2d27" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M108 91q12-6 24 0 2 9-12 14-14-5-12-14Z" fill="#5a2d27"/></g><g class="offen auge" fill="#38201a"><ellipse cx="92" cy="80" rx="9" ry="11"/><ellipse cx="148" cy="80" rx="9" ry="11"/><circle cx="95" cy="76" r="3.4" fill="#fff"/><circle cx="151" cy="76" r="3.4" fill="#fff"/></g><path class="zu auge" d="M81 80q11 9 22 0M137 80q11 9 22 0" stroke="#38201a" stroke-width="4" fill="none" stroke-linecap="round"/></g><path d="M120-46L150 34Q120 46 90 34Z" fill="#2b8fa3"/><path d="M108-12q14 8 26-2M99 12q22 12 43 0" stroke="#ffd76a" stroke-width="6" fill="none"/><path class="" transform="translate(120 -48) scale(1.7)" d="M0-10Q1.4-1.4 10 0 1.4 1.4 0 10-1.4 1.4-10 0-1.4-1.4 0-10Z" fill="#ffd76a"/></g></svg></div></div>
+  <form id="f">
+    <h1>Wie heißt das Codewort?</h1><p class="tr" lang="tr">Parola ne?</p>
+    <input id="w" type="text" aria-label="Codewort" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go">
+    <button id="b">Aufschließen<small lang="tr">Kilidi aç</small></button>
+    <p id="antwort" role="status"></p>
+  </form>
+</main>
+<script>
+(() => {
+  const $ = i => document.getElementById(i), RUNDEN = 600000, PLATZ = 'tuer-schluessel';
+  for (let i = 0; i < 16; i++) document.body.insertAdjacentHTML('afterbegin', `<svg class="stern" viewBox="-10 -10 20 20" style="left:${(i * 37 + 6) % 96}%;top:${(i * 23 + 4) % 60}%;animation-delay:-${i * .37}s"><path d="M0-10Q1.4-1.4 10 0 1.4 1.4 0 10-1.4 1.4-10 0-1.4-1.4 0-10Z"/></svg>`);
+  const tresor = fetch('tresor.bin').then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(b => ({salz: b.slice(0, 16), iv: b.slice(16, 28), inhalt: b.slice(28)}));
+  tresor.catch(() => {});
+  const auf = async (schl, t) => { const text = new TextDecoder().decode(await crypto.subtle.decrypt({name: 'AES-GCM', iv: new Uint8Array(t.iv)}, schl, t.inhalt)); window.TRESORSCHLUESSEL = schl; return text; };
+  const zeige = html => { document.open(); document.write(html); document.close(); };
+  const b64 = b => btoa(String.fromCharCode(...new Uint8Array(b)));
+  const sag = (de, tr) => { $('antwort').innerHTML = `${de}<br><span class="tr" lang="tr">${tr}</span>`; };
+  /* Einmal aufgeschlossen, bleibt es auf diesem Gerät offen */
+  (async () => { try { const k = localStorage.getItem(PLATZ); if (!k) return; const roh = Uint8Array.from(atob(k), c => c.charCodeAt(0)); zeige(await auf(await crypto.subtle.importKey('raw', roh, 'AES-GCM', false, ['decrypt']), await tresor)); } catch {} })();
+  $('f').onsubmit = async e => { e.preventDefault(); const wort = $('w').value.normalize('NFKC').replace(/\s+/g, '').toLowerCase(); if (!wort) return; $('b').disabled = true; sag('Moment …', 'Bir saniye …');
+    let t; try { t = await tresor; } catch { sag('Gerade keine Verbindung. Lade die Seite bitte neu.', 'Şu an bağlantı yok. Lütfen sayfayı yenile.'); $('b').disabled = false; return; }
+    try { const roh = await crypto.subtle.importKey('raw', new TextEncoder().encode(wort), 'PBKDF2', false, ['deriveKey']), schl = await crypto.subtle.deriveKey({name: 'PBKDF2', hash: 'SHA-256', salt: t.salz, iterations: RUNDEN}, roh, {name: 'AES-GCM', length: 256}, true, ['decrypt']), html = await auf(schl, t); try { localStorage.setItem(PLATZ, b64(await crypto.subtle.exportKey('raw', schl))); } catch {} zeige(html); }
+    catch { $('b').disabled = false; const l = $('loewe'); l.classList.remove('nein'); void l.offsetWidth; l.classList.add('nein'); sag('Das war es noch nicht. Versuch es noch einmal.', 'Bu değildi. Bir daha dene.'); $('w').select(); } };
+})();
+</script>
+</body>
+</html>
